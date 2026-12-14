@@ -8,7 +8,7 @@
   "server": {
     "ip": "craftdual.aternos.me",
     "port": 55464,
-    "version": "1.21.9"
+    "version": "1.21.1"
   },
   "position": {
     "enabled": true,
